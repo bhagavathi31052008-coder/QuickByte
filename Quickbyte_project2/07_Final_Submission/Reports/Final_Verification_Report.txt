@@ -1,0 +1,27 @@
+QUICKBITE FINAL SUBMISSION VERIFICATION
+==========================================
+PASS: Cleaned source rows (14673)
+PASS: Unique order IDs (14673)
+PASS: Delivered count (13436)
+PASS: Cancelled count (1237)
+PASS: Measurable lateness count (13378)
+PASS: Sheet exists: Pivot_Monthly (True)
+PASS: Native PivotTable objects: Pivot_Monthly (1)
+PASS: Sheet exists: Pivot_City (True)
+PASS: Native PivotTable objects: Pivot_City (1)
+PASS: Sheet exists: Pivot_Status (True)
+PASS: Native PivotTable objects: Pivot_Status (1)
+PASS: Sheet exists: Pivot_Vehicle (True)
+PASS: Native PivotTable objects: Pivot_Vehicle (1)
+PASS: Sheet exists: Pivot_Coupon (True)
+PASS: Native PivotTable objects: Pivot_Coupon (1)
+PASS: Dashboard exists (True)
+PASS: Three dashboard charts (3)
+PASS: PivotTable XML parts (5)
+PASS: PivotCache XML parts (5)
+PASS: Correct pivot cache ranges (5)
+PASS: No stale pivot cache ranges (0)
+PASS: DOCX opens (88)
+PASS: PDF opens (7)
+
+OVERALL: PASS

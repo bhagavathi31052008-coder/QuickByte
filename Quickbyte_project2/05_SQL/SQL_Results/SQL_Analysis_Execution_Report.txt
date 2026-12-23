@@ -1,0 +1,20 @@
+QUICKBITE DAY 5 - SQL ANALYSIS RESULTS
+================================================
+Database opened in read-only mode.
+
+cancellation_by_city_reason: 24 result rows
+Output: cancellation_by_city_reason.csv
+delivery_time_by_city: 6 result rows
+Output: delivery_time_by_city.csv
+late_rate_by_vehicle: 3 result rows
+Output: late_rate_by_vehicle.csv
+restaurant_performance: 180 result rows
+Output: restaurant_performance.csv
+repeat_customers_by_city: 6 result rows
+Output: repeat_customers_by_city.csv
+quick50_first_order_cohort: 2 result rows
+Output: quick50_first_order_cohort.csv
+
+All six SQL analysis queries executed successfully.
+Each result was exported to a separate CSV file.
+The source database was opened read-only.

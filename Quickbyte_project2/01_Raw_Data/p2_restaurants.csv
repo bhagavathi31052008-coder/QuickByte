@@ -1,0 +1,181 @@
+restaurant_id,restaurant_name,city,cuisine,price_band,is_cloud_kitchen
+R001,Dosa Tadka,Bengaluru,Burgers,₹₹,No
+R002,Tandoor Tadka,Bengaluru,Biryani,₹₹₹,Yes
+R003,Junction Grill,Bengaluru,Healthy,₹₹,No
+R004,Crust Tadka,Bengaluru,Biryani,₹,No
+R005,House Masala,Bengaluru,South Indian,₹₹₹,No
+R006,Bowl Wok ,Bengaluru,Street Food,₹₹,Yes
+R007,Grill Wok,Bengaluru,South Indian,₹₹,No
+R008,Grill Tadka,Bengaluru,Burgers,₹₹,No
+R009,Express Express,Bengaluru,Biryani,₹₹₹,Yes
+R010,Tandoor Grill,Bengaluru,Street Food,₹₹₹,No
+R011,Corner Corner,Bengaluru,Burgers,₹₹,No
+R012,Corner Wok,Bengaluru,Healthy,₹₹,Yes
+R013,Biryani Bites,Bengaluru,North Indian,₹₹,Yes
+R014,Bowl House,Bengaluru,South Indian,₹₹₹,No
+R015,Crust Momo,Bengaluru,Biryani,₹₹₹,Yes
+R016,Spice Bowl,Bengaluru,Biryani,₹₹₹,No
+R017,Crust Spice,Bengaluru,Burgers,₹₹,No
+R018,Spice Tandoor,Bengaluru,Desserts,₹,No
+R019,Corner Grill,Bengaluru,Biryani,₹,Yes
+R020,Tandoor Momo,Bengaluru,Biryani,₹₹₹,No
+R021,Kitchen Dosa,Bengaluru,South Indian,₹₹,Yes
+R022,Dosa Kitchen,Bengaluru,South Indian,₹₹,Yes
+R023,Tandoor Junction,Bengaluru,North Indian,₹₹₹,No
+R024,Dosa Corner,Bengaluru,Chinese,₹₹,Yes
+R025,Momo Momo,Bengaluru,North Indian,₹₹₹,No
+R026,Momo Wok,Bengaluru,Biryani,₹₹,No
+R027,Dosa Momo,Bengaluru,Street Food,₹₹,Yes
+R028,Tadka Masala,Bengaluru,Biryani,₹₹,No
+R029,Kitchen Shake,Bengaluru,Biryani,₹,No
+R030,Grill Grill,Bengaluru,Pizza,₹₹,No
+R031,Tandoor Junction,Bengaluru,North Indian,₹₹,No
+R032,Crust Bites ,Bengaluru,South Indian,₹,No
+R033,Bites Junction,Bengaluru,Desserts,₹,No
+R034,Shake Masala,Bengaluru,North Indian,₹₹,No
+R035,Tadka Junction,Bengaluru,South Indian,₹₹,No
+R036,Grill Tadka,Bengaluru,Desserts,₹₹,No
+R037,Kitchen Express,Bengaluru,Street Food,₹,No
+R038,Masala Grill,Bengaluru,Chinese,₹,No
+R039,Grill Curry,Bengaluru,Biryani,₹₹,No
+R040,Corner Express,Bengaluru,Biryani,₹₹₹,No
+R041,Bites Corner,Bengaluru,Burgers,₹₹₹,No
+R042,Momo Grill,Bengaluru,South Indian,₹,No
+R043,Kitchen Bowl,Bengaluru,South Indian,₹₹,No
+R044,Dosa Kitchen ,Bengaluru,Chinese,₹,Yes
+R045,Tandoor Junction,Bengaluru,Chinese,₹₹,Yes
+R046,Spice Corner,Bengaluru,Healthy,₹₹,Yes
+R047,Momo Tadka,Bengaluru,South Indian,₹₹,No
+R048,Crust Grill,Mumbai,Biryani,₹₹₹,Yes
+R049,Spice Wok,Mumbai,Chinese,₹₹,No
+R050,Momo House,Mumbai,Desserts,₹₹,No
+R051,Crust Spice,Mumbai,Chinese,₹₹,No
+R052,Dosa Tandoor,Mumbai,South Indian,₹₹₹,No
+R053,Kitchen Crust,Mumbai,Chinese,₹₹,Yes
+R054,Corner Tandoor,Mumbai,Chinese,₹₹,No
+R055,Corner Bowl,Mumbai,Pizza,₹,Yes
+R056,Corner Momo ,Mumbai,Desserts,₹,Yes
+R057,Bites Express,Mumbai,Chinese,₹₹,No
+R058,Express Spice ,Mumbai,North Indian,₹₹₹,Yes
+R059,Curry Crust ,Mumbai,Biryani,₹₹,No
+R060,Tandoor Junction,Mumbai,Burgers,₹₹,No
+R061,Express Bowl,Mumbai,Biryani,₹,Yes
+R062,Momo Wok,Mumbai,Healthy,₹₹,No
+R063,Shake Bites,Mumbai,Street Food,₹₹,No
+R064,Curry Masala,Mumbai,North Indian,₹₹₹,No
+R065,Masala Momo,Mumbai,Desserts,₹₹,No
+R066,Spice Spice ,Mumbai,North Indian,₹₹₹,No
+R067,Dosa Express,Mumbai,North Indian,₹₹₹,No
+R068,Wok Biryani,Mumbai,Pizza,₹₹₹,Yes
+R069,House Bowl,Mumbai,Healthy,₹₹₹,No
+R070,Corner Bowl,Mumbai,Biryani,₹₹₹,Yes
+R071,Bowl Tadka,Mumbai,Biryani,₹,No
+R072,Curry Express,Mumbai,Chinese,₹₹,Yes
+R073,Grill Corner,Mumbai,North Indian,₹₹,No
+R074,Bowl Bowl,Mumbai,Biryani,₹₹,No
+R075,Bowl Shake,Mumbai,Street Food,₹₹,No
+R076,Bites Grill,Mumbai,Biryani,₹,No
+R077,Momo Dosa,Mumbai,Desserts,₹₹₹,No
+R078,Curry Bites,Mumbai,Healthy,₹,No
+R079,Momo Tadka,Mumbai,North Indian,₹₹,Yes
+R080,Biryani Shake,Mumbai,Chinese,₹₹,No
+R081,Wok Dosa,Mumbai,Pizza,₹₹₹,Yes
+R082,Masala Express,Mumbai,Street Food,₹₹,No
+R083,Kitchen House,Mumbai,Biryani,₹₹,Yes
+R084,Bowl Tadka,Mumbai,South Indian,₹,No
+R085,Bites Curry,Mumbai,South Indian,₹₹,Yes
+R086,Wok Wok,Mumbai,Burgers,₹₹,No
+R087,Grill Bowl,Mumbai,South Indian,₹₹,No
+R088,House Tandoor,Delhi,Chinese,₹₹,No
+R089,Grill Momo,Delhi,North Indian,₹,No
+R090,Tadka Momo,Delhi,Biryani,₹,Yes
+R091,Momo House,Delhi,Burgers,₹₹,No
+R092,Junction Tandoor,Delhi,Biryani,₹₹,No
+R093,Express Grill,Delhi,Pizza,₹₹,No
+R094,Momo Spice ,Delhi,Chinese,₹,No
+R095,Spice Shake,Delhi,Pizza,₹₹,No
+R096,Kitchen Tadka,Delhi,Burgers,₹,Yes
+R097,Kitchen Kitchen,Delhi,Burgers,₹₹,No
+R098,Bowl Spice,Delhi,Street Food,₹,Yes
+R099,Bites Shake,Delhi,South Indian,₹₹,No
+R100,Tandoor Curry,Delhi,North Indian,₹,No
+R101,Bites Bites,Delhi,Biryani,₹₹,No
+R102,Biryani House,Delhi,Chinese,₹₹₹,No
+R103,Spice Crust ,Delhi,Biryani,₹₹,No
+R104,Express Tandoor,Delhi,Burgers,₹₹₹,No
+R105,Spice Wok,Delhi,North Indian,₹₹,No
+R106,Kitchen Wok,Delhi,North Indian,₹₹,No
+R107,House Tadka,Delhi,Chinese,₹,No
+R108,Corner Tadka,Delhi,Pizza,₹₹₹,No
+R109,Crust Junction,Delhi,Healthy,₹₹,Yes
+R110,Biryani Junction,Delhi,Chinese,₹₹,No
+R111,Biryani Crust,Delhi,Pizza,₹₹,Yes
+R112,Tandoor Express,Delhi,Biryani,₹₹,No
+R113,Spice Wok,Delhi,Pizza,₹₹,Yes
+R114,Shake Tadka,Delhi,South Indian,₹₹₹,No
+R115,Spice Momo,Delhi,Burgers,₹₹,No
+R116,Tandoor Corner,Delhi,Biryani,₹,No
+R117,Masala Crust,Delhi,Street Food,₹₹,No
+R118,Wok Grill,Delhi,Biryani,₹,No
+R119,Masala Tadka,Delhi,South Indian,₹₹₹,No
+R120,Express Shake,Delhi,Burgers,₹₹,Yes
+R121,Tandoor Express,Delhi,Burgers,₹,No
+R122,Wok Kitchen ,Hyderabad,Biryani,₹₹₹,No
+R123,Tadka Kitchen,Hyderabad,Biryani,₹₹,No
+R124,Tadka Momo,Hyderabad,Burgers,₹₹₹,No
+R125,Crust Wok,Hyderabad,Chinese,₹,No
+R126,Tadka Corner,Hyderabad,Biryani,₹,No
+R127,Bowl Dosa,Hyderabad,Healthy,₹,No
+R128,House House ,Hyderabad,Desserts,₹₹,No
+R129,Tadka Masala,Hyderabad,South Indian,₹₹,No
+R130,Tandoor Corner,Hyderabad,Biryani,₹₹,No
+R131,Bites Momo,Hyderabad,Chinese,₹₹,No
+R132,Express Kitchen,Hyderabad,Desserts,₹₹₹,Yes
+R133,Spice Corner,Hyderabad,Desserts,₹₹₹,No
+R134,Momo Kitchen,Hyderabad,Desserts,₹,No
+R135,Corner Corner ,Hyderabad,Street Food,₹₹,No
+R136,Corner Momo,Hyderabad,South Indian,₹₹₹,No
+R137,Momo House,Hyderabad,South Indian,₹₹,No
+R138,Grill Masala,Hyderabad,South Indian,₹₹₹,Yes
+R139,Spice Bowl,Hyderabad,North Indian,₹₹₹,Yes
+R140,Biryani Express,Hyderabad,Biryani,₹₹,Yes
+R141,Wok Curry,Hyderabad,Biryani,₹,No
+R142,Tadka Wok,Hyderabad,North Indian,₹₹,No
+R143,House Grill,Hyderabad,Biryani,₹₹,No
+R144,Dosa House,Hyderabad,Biryani,₹₹,Yes
+R145,Dosa Express,Pune,Pizza,₹,No
+R146,Bowl Bites,Pune,Pizza,₹₹₹,No
+R147,Spice Bowl,Pune,Healthy,₹,Yes
+R148,Tadka Junction,Pune,North Indian,₹₹,No
+R149,Shake Express,Pune,Desserts,₹₹,No
+R150,Bowl Shake,Pune,Biryani,₹₹,Yes
+R151,Masala Express,Pune,Chinese,₹₹,Yes
+R152,Express Tandoor,Pune,North Indian,₹₹,No
+R153,Biryani Biryani,Pune,Biryani,₹₹₹,No
+R154,Spice Express,Pune,South Indian,₹,No
+R155,Curry Tadka,Pune,Biryani,₹,No
+R156,Tadka Bowl,Pune,Biryani,₹₹₹,Yes
+R157,Shake Spice,Pune,Biryani,₹₹,Yes
+R158,Momo Tandoor,Pune,Biryani,₹,No
+R159,Biryani Curry,Pune,South Indian,₹₹,No
+R160,Express Bowl,Pune,Chinese,₹₹₹,No
+R161,Bowl Corner,Pune,Desserts,₹,No
+R162,Corner Tadka,Pune,North Indian,₹₹,No
+R163,Express Junction,Pune,Pizza,₹₹,No
+R164,Grill House,Pune,Pizza,₹,No
+R165,Spice Tadka,Chennai,North Indian,₹,Yes
+R166,Spice Biryani,Chennai,Desserts,₹₹,Yes
+R167,Tandoor Curry,Chennai,North Indian,₹₹₹,No
+R168,Kitchen Junction,Chennai,Burgers,₹,Yes
+R169,Momo Spice,Chennai,North Indian,₹₹,No
+R170,Grill Shake,Chennai,Pizza,₹,No
+R171,House Shake,Chennai,Chinese,₹,No
+R172,Corner Spice,Chennai,Street Food,₹₹,No
+R173,Bowl Corner,Chennai,North Indian,₹,No
+R174,Biryani Curry ,Chennai,Biryani,₹,Yes
+R175,Curry Bites,Chennai,Street Food,₹₹₹,No
+R176,Spice Bowl,Chennai,Chinese,₹₹₹,Yes
+R177,Curry Bites,Chennai,Biryani,₹₹₹,No
+R178,Tadka Shake,Chennai,Chinese,₹,No
+R179,Kitchen Kitchen,Chennai,North Indian,₹₹,Yes
+R180,Kitchen Dosa,Chennai,Chinese,₹,No

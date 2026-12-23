@@ -1,0 +1,25 @@
+﻿restaurant_city,cancel_reason,cancelled_orders
+Delhi,Rider not found,114
+Mumbai,Rider not found,105
+Bengaluru,Customer cancelled,88
+Bengaluru,Rider not found,88
+Mumbai,Customer cancelled,81
+Delhi,Customer cancelled,69
+Chennai,Rider not found,68
+Hyderabad,Rider not found,66
+Bengaluru,Restaurant closed,64
+Delhi,Restaurant closed,58
+Mumbai,Restaurant closed,57
+Pune,Rider not found,53
+Hyderabad,Restaurant closed,49
+Hyderabad,Customer cancelled,46
+Pune,Customer cancelled,40
+Bengaluru,Payment failed,37
+Chennai,Restaurant closed,27
+Pune,Restaurant closed,27
+Chennai,Customer cancelled,25
+Delhi,Payment failed,25
+Mumbai,Payment failed,21
+Pune,Payment failed,12
+Hyderabad,Payment failed,11
+Chennai,Payment failed,6

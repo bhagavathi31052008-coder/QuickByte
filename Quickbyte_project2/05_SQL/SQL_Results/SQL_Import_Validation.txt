@@ -1,0 +1,25 @@
+QUICKBITE DAY 5 - SQL DATABASE IMPORT REPORT
+====================================================
+Database: quickbite.db
+
+Imported table counts:
+customers: 3,200
+restaurants: 180
+riders: 220
+orders: 14,673
+
+Validation results:
+orders: 14,673
+unique_orders: 14,673
+missing_riders: 494
+cancelled: 1,237
+delivered: 13,436
+left_join_rows: 14,673
+invalid_customers: 0
+invalid_restaurants: 0
+invalid_riders: 0
+SQLite integrity: ok
+
+Result: ALL IMPORT AND VALIDATION CHECKS PASSED
+Blank CSV cells were imported as SQL NULL.
+LEFT JOIN retained every order without multiplying rows.

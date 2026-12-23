@@ -1,0 +1,221 @@
+rider_id,city,vehicle_type,joined_date
+D001,Bengaluru,Bike,2024-10-26
+D002,Bengaluru,EV scooter,2024-11-06
+D003,Bengaluru,EV scooter,2024-03-24
+D004,Bengaluru,Bike,2024-07-29
+D005,Bengaluru,Bike,2024-11-07
+D006,Bengaluru,Bike,2025-08-08
+D007,Bengaluru,Cycle,2025-08-21
+D008,Bengaluru,EV scooter,2024-08-08
+D009,Bengaluru,Bike,2025-09-29
+D010,Bengaluru,Bike,2024-09-01
+D011,Bengaluru,Bike,2025-04-14
+D012,Bengaluru,Bike,2024-04-16
+D013,Bengaluru,Cycle,2024-01-19
+D014,Bengaluru,Bike,2025-04-05
+D015,Bengaluru,EV scooter,2024-05-25
+D016,Bengaluru,Bike,2025-05-04
+D017,Bengaluru,Bike,2025-05-26
+D018,Bengaluru,Bike,2025-01-23
+D019,Bengaluru,Bike,2025-07-18
+D020,Bengaluru,Bike,2024-09-23
+D021,Bengaluru,Cycle,2024-05-08
+D022,Bengaluru,Bike,2025-10-22
+D023,Bengaluru,Bike,2024-04-20
+D024,Bengaluru,Bike,2025-11-20
+D025,Bengaluru,EV scooter,2025-09-30
+D026,Bengaluru,Bike,2025-02-15
+D027,Bengaluru,Bike,2025-08-27
+D028,Bengaluru,Bike,2024-01-31
+D029,Bengaluru,Bike,2024-05-15
+D030,Bengaluru,Bike,2024-12-18
+D031,Bengaluru,Bike,2025-11-20
+D032,Bengaluru,Bike,2024-03-08
+D033,Bengaluru,EV scooter,2024-06-11
+D034,Bengaluru,Cycle,2024-05-30
+D035,Bengaluru,Bike,2025-07-13
+D036,Bengaluru,EV scooter,2024-10-30
+D037,Bengaluru,EV scooter,2024-02-23
+D038,Bengaluru,Bike,2024-05-23
+D039,Bengaluru,Bike,2024-12-06
+D040,Bengaluru,EV scooter,2025-01-31
+D041,Bengaluru,Bike,2024-05-25
+D042,Bengaluru,Bike,2024-12-07
+D043,Bengaluru,EV scooter,2024-04-20
+D044,Bengaluru,Bike,2024-10-03
+D045,Bengaluru,EV scooter,2025-11-02
+D046,Bengaluru,EV scooter,2025-01-12
+D047,Bengaluru,Bike,2024-08-02
+D048,Bengaluru,Bike,2024-07-04
+D049,Bengaluru,EV scooter,2024-06-14
+D050,Bengaluru,EV scooter,2024-07-22
+D051,Bengaluru,EV scooter,2024-08-27
+D052,Bengaluru,Bike,2025-04-14
+D053,Bengaluru,EV scooter,2024-06-07
+D054,Bengaluru,Bike,2024-12-03
+D055,Bengaluru,Bike,2024-12-25
+D056,Bengaluru,Bike,2025-04-25
+D057,Bengaluru,EV scooter,2025-05-31
+D058,Mumbai,Cycle,2024-12-22
+D059,Mumbai,Bike,2024-09-04
+D060,Mumbai,Bike,2025-09-09
+D061,Mumbai,Bike,2025-09-11
+D062,Mumbai,Bike,2024-12-11
+D063,Mumbai,Bike,2024-06-06
+D064,Mumbai,EV scooter,2024-03-14
+D065,Mumbai,EV scooter,2025-05-01
+D066,Mumbai,Bike,2024-11-12
+D067,Mumbai,EV scooter,2025-05-25
+D068,Mumbai,Bike,2025-11-29
+D069,Mumbai,Bike,2024-09-21
+D070,Mumbai,EV scooter,2024-10-14
+D071,Mumbai,Bike,2024-03-29
+D072,Mumbai,Bike,2024-04-29
+D073,Mumbai,EV scooter,2025-01-25
+D074,Mumbai,Cycle,2025-05-29
+D075,Mumbai,Cycle,2024-01-05
+D076,Mumbai,Bike,2025-01-24
+D077,Mumbai,EV scooter,2025-08-13
+D078,Mumbai,EV scooter,2025-08-20
+D079,Mumbai,Bike,2024-06-10
+D080,Mumbai,Bike,2025-11-21
+D081,Mumbai,Bike,2024-11-08
+D082,Mumbai,Cycle,2024-07-16
+D083,Mumbai,Bike,2024-10-02
+D084,Mumbai,Bike,2024-10-11
+D085,Mumbai,Bike,2024-09-30
+D086,Mumbai,Bike,2025-03-27
+D087,Mumbai,Bike,2025-11-26
+D088,Mumbai,Bike,2025-02-21
+D089,Mumbai,Bike,2024-12-22
+D090,Mumbai,Bike,2024-08-16
+D091,Mumbai,Bike,2024-12-18
+D092,Mumbai,Bike,2025-11-07
+D093,Mumbai,EV scooter,2025-08-29
+D094,Mumbai,EV scooter,2025-06-27
+D095,Mumbai,Cycle,2025-05-02
+D096,Mumbai,Cycle,2024-05-24
+D097,Mumbai,Bike,2025-11-08
+D098,Mumbai,Bike,2025-11-30
+D099,Mumbai,Bike,2024-08-14
+D100,Mumbai,Bike,2024-11-30
+D101,Mumbai,Bike,2025-11-25
+D102,Mumbai,EV scooter,2024-06-06
+D103,Mumbai,EV scooter,2024-12-26
+D104,Mumbai,Bike,2025-02-05
+D105,Mumbai,EV scooter,2024-06-11
+D106,Delhi,Bike,2025-09-24
+D107,Delhi,Bike,2024-09-30
+D108,Delhi,Cycle,2024-11-12
+D109,Delhi,Bike,2024-05-31
+D110,Delhi,Cycle,2025-07-31
+D111,Delhi,EV scooter,2024-06-18
+D112,Delhi,EV scooter,2025-09-18
+D113,Delhi,EV scooter,2024-12-10
+D114,Delhi,Bike,2024-04-21
+D115,Delhi,Bike,2025-02-08
+D116,Delhi,Bike,2024-11-12
+D117,Delhi,Bike,2024-03-27
+D118,Delhi,Bike,2025-01-31
+D119,Delhi,Bike,2025-10-04
+D120,Delhi,EV scooter,2024-05-14
+D121,Delhi,Bike,2025-07-02
+D122,Delhi,EV scooter,2025-04-10
+D123,Delhi,Bike,2024-11-02
+D124,Delhi,EV scooter,2024-02-14
+D125,Delhi,EV scooter,2025-10-06
+D126,Delhi,Cycle,2024-04-20
+D127,Delhi,EV scooter,2025-08-22
+D128,Delhi,Bike,2025-05-27
+D129,Delhi,Bike,2024-08-14
+D130,Delhi,Bike,2024-08-13
+D131,Delhi,Bike,2024-10-20
+D132,Delhi,Bike,2025-07-15
+D133,Delhi,Bike,2024-11-02
+D134,Delhi,Bike,2025-06-16
+D135,Delhi,Bike,2025-08-17
+D136,Delhi,Cycle,2025-10-04
+D137,Delhi,Bike,2025-02-19
+D138,Delhi,Bike,2024-10-20
+D139,Delhi,EV scooter,2025-11-08
+D140,Delhi,Bike,2025-01-23
+D141,Delhi,Cycle,2024-02-04
+D142,Delhi,Bike,2024-03-04
+D143,Delhi,Bike,2025-11-28
+D144,Delhi,Cycle,2024-02-17
+D145,Delhi,EV scooter,2024-07-16
+D146,Delhi,EV scooter,2025-04-05
+D147,Delhi,Cycle,2024-09-24
+D148,Hyderabad,Bike,2025-09-21
+D149,Hyderabad,Bike,2025-03-04
+D150,Hyderabad,Bike,2024-04-01
+D151,Hyderabad,EV scooter,2024-01-26
+D152,Hyderabad,Bike,2024-09-09
+D153,Hyderabad,Bike,2025-10-08
+D154,Hyderabad,Bike,2024-12-01
+D155,Hyderabad,EV scooter,2024-06-13
+D156,Hyderabad,EV scooter,2025-09-28
+D157,Hyderabad,Bike,2025-04-25
+D158,Hyderabad,Bike,2024-04-05
+D159,Hyderabad,Bike,2025-02-12
+D160,Hyderabad,Bike,2025-03-14
+D161,Hyderabad,Cycle,2024-12-24
+D162,Hyderabad,Bike,2025-03-22
+D163,Hyderabad,Cycle,2025-07-31
+D164,Hyderabad,EV scooter,2025-09-15
+D165,Hyderabad,EV scooter,2024-09-26
+D166,Hyderabad,Bike,2025-01-25
+D167,Hyderabad,EV scooter,2025-05-20
+D168,Hyderabad,Bike,2024-08-06
+D169,Hyderabad,Cycle,2024-08-16
+D170,Hyderabad,Bike,2025-06-03
+D171,Hyderabad,Bike,2025-03-29
+D172,Hyderabad,EV scooter,2024-06-25
+D173,Hyderabad,EV scooter,2025-04-15
+D174,Hyderabad,Bike,2025-05-27
+D175,Hyderabad,Bike,2025-05-05
+D176,Hyderabad,Bike,2024-11-07
+D177,Pune,Bike,2025-06-28
+D178,Pune,Cycle,2024-02-09
+D179,Pune,Bike,2024-01-17
+D180,Pune,EV scooter,2024-08-31
+D181,Pune,Bike,2024-09-17
+D182,Pune,EV scooter,2025-02-25
+D183,Pune,Bike,2024-07-08
+D184,Pune,EV scooter,2024-05-12
+D185,Pune,EV scooter,2024-09-22
+D186,Pune,EV scooter,2025-04-04
+D187,Pune,Bike,2025-10-16
+D188,Pune,Bike,2025-01-12
+D189,Pune,Bike,2024-10-24
+D190,Pune,EV scooter,2025-03-09
+D191,Pune,Bike,2024-03-17
+D192,Pune,Cycle,2025-10-09
+D193,Pune,Bike,2024-02-10
+D194,Pune,Bike,2024-12-09
+D195,Pune,EV scooter,2024-06-21
+D196,Pune,Cycle,2024-05-19
+D197,Pune,Bike,2025-09-28
+D198,Pune,Bike,2024-10-06
+D199,Pune,Cycle,2025-11-30
+D200,Pune,EV scooter,2024-12-29
+D201,Chennai,Bike,2025-04-26
+D202,Chennai,EV scooter,2025-03-14
+D203,Chennai,Bike,2025-11-19
+D204,Chennai,Bike,2024-01-10
+D205,Chennai,Bike,2025-10-13
+D206,Chennai,Bike,2024-12-05
+D207,Chennai,EV scooter,2024-01-24
+D208,Chennai,EV scooter,2024-12-30
+D209,Chennai,Cycle,2025-08-10
+D210,Chennai,Bike,2025-09-29
+D211,Chennai,Bike,2025-08-29
+D212,Chennai,Bike,2025-08-02
+D213,Chennai,Cycle,2025-09-17
+D214,Chennai,Bike,2025-09-15
+D215,Chennai,Bike,2025-01-11
+D216,Chennai,Bike,2025-11-11
+D217,Chennai,EV scooter,2025-01-30
+D218,Chennai,Bike,2024-03-22
+D219,Chennai,Bike,2024-09-15
+D220,Chennai,Bike,2024-04-09
